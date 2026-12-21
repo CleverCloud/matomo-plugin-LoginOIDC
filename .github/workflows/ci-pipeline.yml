@@ -39,7 +39,7 @@ jobs:
           submodules: 'recursive'
           path: ${{ github.workspace }}/matomo
       - name: Install php
-        uses: shivammathur/setup-php@1a18b2267f80291a81ca1d33e7c851fe09e7dfc4
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a
         with:
           php-version: ${{ matrix.php }}
           extensions: curl, gd, xml, mbstring, mysql
